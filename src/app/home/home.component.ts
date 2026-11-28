@@ -179,17 +179,20 @@ export class HomeComponent implements AfterViewInit {
       label: 'Pós-Graduação',
       items: [
         {
-          title: 'Mestrado',
-          subtitle: 'Análise de Óbitos de Acordo Com a Fase De Cuidado em Transplante Cardíaco',
-          period: 'Concluído',
-          desc: 'Título de Mestre em Cirurgia e Oftalmologia pela Faculdade de Medicina da UFMG, obtido em Maio de 2026'
-        },
-        {
           title: 'Doutorado',
           subtitle: 'Qualidade Assistencial em Transplante Cardíaco',
           period: 'Atual',
           desc: 'Doutorado em andamento no Programa de Pós-Graduação em Cirurgia e Oftalmologia da Faculdade de Medicina da UFMG'
+        },
+        {
+          title: 'Mestrado',
+          subtitle: 'Análise de Óbitos de Acordo Com a Fase De Cuidado em Transplante Cardíaco',
+          period: 'Concluído',
+          desc: 'Título de Mestre em Cirurgia e Oftalmologia pela Faculdade de Medicina da UFMG, obtido em Maio de 2026',
+          linkUrl: 'https://repositorio.ufmg.br/server/api/core/bitstreams/80db7a2a-0f24-49bc-a989-096c4d9d2c1a/content',
+          linkLabel:'Acessar dissertação'
         }
+
       ]
     },
 
@@ -215,14 +218,18 @@ export class HomeComponent implements AfterViewInit {
             }
           ]
         },
-        /**
-         * {
+        {
           title: 'Faculdade de Medicina - UFMG',
-          subtitle: 'Professor Substituto - Departamento de Cirurgia',
-          period: '2024 - Atual',
-          desc: 'Professor substituto das disciplinas XXXX'
+          subtitle: 'Professor Assitente - Departamento de Cirurgia',
+          period: '2026 - Atual',
+          desc: 'Atuação no ensino e na formação acadêmica de estudantes de Medicina, com participação em atividades teóricas e práticas na área de Cirurgia.'
         },
-         */
+        {
+          title: 'Hospital Felício Rocho',
+          subtitle: 'Coordenadora da Residência e Especialização em Cirurgia Cardiovascular',
+          period: '2026 - Atual',
+          desc: 'Responsável pela organização, gestão e acompanhamento das atividades acadêmicas e práticas dos programas de residência e especialização em Cirurgia Cardiovascular',
+        },
         {
           title: 'Centro de Telessaúde do Hospital das Clínicas - UFMG',
           subtitle: 'Plantonista da Linha de Cuidados em Infarto Agudo do Miocárdio',
@@ -235,24 +242,25 @@ export class HomeComponent implements AfterViewInit {
           period: '2024 - Atual',
           desc: 'Site de conteúdos educativos nas áreas de Cardiointensivismo e Cirurgia Cardiovascular'
         },
-        {
-          title: 'Instituto Orizonti',
-          subtitle: 'Atendimentos Ambulatoriais em Cirurgia Cardiovascular',
-          period: '2023 - Atual',
-          desc: ''
-        },
-        {
+        /**
+         * {
           title: 'Instituto Orizonti',
           subtitle: 'Plantonista na Unidade Coronariana',
           period: '2023 - Atual',
           desc: ''
         },
+         */
         {
           title: 'Hospital Evangélico - Centro de Especialidades',
           subtitle: 'Atendimentos Ambulatoriais em Cirurgia Cardiovascular',
           period: '2024 - Atual',
           desc: ''
-        }
+        },{
+          title: 'Instituto Orizonti',
+          subtitle: 'Atendimentos Ambulatoriais em Cirurgia Cardiovascular',
+          period: '2023 - Atual',
+          desc: ''
+        },
       ]
     }
   ];
@@ -275,6 +283,16 @@ export class HomeComponent implements AfterViewInit {
     text: 'Atuação no Ensino de Médicos Residentes no Hospital das Clínicas (UFMG) e Hospital Felício Rocho'
   },
   {
+    icon: 'school',
+    title: 'Atividade Acadêmica',
+    text: 'Professora Assistente do Departamento de Cirurgia da Faculdade de Medicina - UFMG'
+  },
+  {
+    icon: 'star_shine',
+    title: 'Especialista',
+    text: 'Título de Cirurgiã Cardiovascular certificado pela Sociedade Brasileira de Cirurgia Cardiovascular'
+  },
+  {
     icon: 'biotech',
     title: 'Pesquisa Científica',
     text: 'Publicações em Revistas Científicas de impacto, apresentações em Congressos Nacionais e Internacionais'
@@ -287,11 +305,7 @@ export class HomeComponent implements AfterViewInit {
     text: ''
   },
    */
-  {
-    icon: 'star_shine',
-    title: 'Especialista',
-    text: 'Título de Cirurgiã Cardiovascular certificado pela Sociedade Brasileira de Cirurgia Cardiovascular'
-  },
+
   {
     icon: 'volunteer_activism',
     title: 'Trabalho Voluntário',
@@ -303,9 +317,10 @@ export class HomeComponent implements AfterViewInit {
     text: 'Instrutora certificada em Suporte Avançado de Vida em Cardiologia pela American Heart Association'
   },
   {
-    icon: 'school',
-    title: 'Atividade Acadêmica',
-    text: 'Professora Substituta do Departamento de Cirurgia da Faculdade de Medicina - UFMG'
+    icon: 'diversity_1',
+    title: 'Coordenação de Residência e Especialização ',
+    text: 'Organização, gestão e acompanhamento'
   },
+
  ];
 }

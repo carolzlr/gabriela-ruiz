@@ -177,16 +177,16 @@ export class HomeEsComponent implements AfterViewInit {
       label: 'Posgrado',
       items: [
         {
-          title: 'Maestría',
-          subtitle: 'Análisis de Mortalidad según la Fase de Cuidado en Trasplante Cardíaco',
-          period: 'Concluido',
-          desc: 'Título de Magíster en Cirugía y Oftalmología por la Facultad de Medicina de la UFMG, obtenido en mayo de 2026.'
-        },
-        {
           title: 'Doctorado',
           subtitle: 'Calidad Asistencial en Trasplante Cardíaco',
           period: 'Actual',
           desc: 'Doctorado en curso en el Programa de Posgrado en Cirugía y Oftalmología de la Facultad de Medicina de la UFMG.'
+        },
+        {
+          title: 'Maestría',
+          subtitle: 'Análisis de Mortalidad según la Fase de Cuidado en Trasplante Cardíaco',
+          period: 'Concluido',
+          desc: 'Título de Magíster en Cirugía y Oftalmología por la Facultad de Medicina de la UFMG, obtenido en mayo de 2026.'
         }
       ]
     },
