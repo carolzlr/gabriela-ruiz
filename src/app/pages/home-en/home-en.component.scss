@@ -829,6 +829,34 @@ section {
         }
       }
 
+      .timeline-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: 14px;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--roxo);
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+        .material-symbols-outlined {
+          font-size: 16px;
+          transition: transform 0.3s ease;
+        }
+
+        &:hover {
+          color: var(--rosa-2);
+          text-decoration: underline;
+          text-underline-offset: 3px;
+
+          .material-symbols-outlined {
+            transform: translate(2px, -2px);
+          }
+        }
+      }
+
       .timeline-subtitle {
         font-family: 'Montserrat', sans-serif;
         font-weight: 500;

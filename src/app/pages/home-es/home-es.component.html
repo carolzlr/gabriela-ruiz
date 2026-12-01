@@ -72,6 +72,11 @@
         </p>
         <p>
           Actualmente, se desempeña como Cirujana y Preceptora de la Residencia Médica en Cirugía Cardiovascular en el HC-UFMG.
+        </p>
+        <p>
+          Es profesora asistente del Departamento de Cirugía de la Facultad de Medicina de la UFMG y coordinadora de la residencia y especialización en Cirugía Cardiovascular del Hospital Felício Rocho.
+        </p>
+        <p>
           También integra el equipo del Dr. Cláudio Gelape, ejerciendo en los Hospitales Felício Rocho, Mater Dei y Lifecenter.
         </p>
         <p>
@@ -178,6 +183,16 @@
 
         <p class="timeline-subtitle">{{ item.subtitle }}</p>
         <p class="timeline-desc">{{ item.desc }}</p>
+
+        <a
+          *ngIf="item.linkUrl"
+          class="timeline-link"
+          [href]="item.linkUrl"
+          target="_blank"
+          rel="noopener noreferrer">
+          <span>{{ item.linkLabel || 'Ler dissertação '}}</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+        </a>
 
         <!-- EXTRAS -->
         <div class="timeline-extras"

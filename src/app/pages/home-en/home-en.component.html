@@ -67,16 +67,21 @@
 
       <div class="about-description">
         <p>
-          Cardiovascular Surgeon with a degree from Hospital das Clínicas of the Federal University of Minas Gerais (UFMG).
+          Cardiovascular Surgeon trained at the Hospital das Clínicas of the Federal University of Minas Gerais (UFMG).
           Has extensive experience in high-complexity surgical procedures.
         </p>
         <p>
-          Currently, serves as Surgeon and Preceptor for the Medical Residency in Cardiovascular Surgery at HC-UFMG.
-          Is also a member of Dr. Cláudio Gelape's team, practicing at Felício Rocho, Mater Dei, and Lifecenter Hospitals.
+          Currently, serves as Cardiovascular Surgeon and preceptor for the medical residency program in cardiovascular surgery at HC-UFMG.
         </p>
         <p>
-          Her work is driven by empathy, the application of modern techniques, and close, attentive patient care,
-          providing safety and peace of mind during delicate moments.
+          Assistant Professor in the Department of Surgery at the UFMG School of Medicine, and Coordinator of the residency and specialization program in cardiovascular surgery at Hospital Felício Rocho.
+        </p>
+        <p>
+          Also a member of Dr. Cláudio Gelape's surgical team, practicing at Felício Rocho, Mater Dei, and Lifecenter Hospitals.
+        </p>
+        <p>
+          Her practice is defined by empathy, the application of modern techniques, and close, compassionate patient care,
+          ensuring a sense of security and peace of mind during delicate moments.
         </p>
       </div>
       <div class="about-locations">
@@ -178,6 +183,16 @@
 
         <p class="timeline-subtitle">{{ item.subtitle }}</p>
         <p class="timeline-desc">{{ item.desc }}</p>
+
+        <a
+          *ngIf="item.linkUrl"
+          class="timeline-link"
+          [href]="item.linkUrl"
+          target="_blank"
+          rel="noopener noreferrer">
+          <span>{{ item.linkLabel || 'Ler dissertação '}}</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+        </a>
 
         <!-- EXTRAS -->
         <div class="timeline-extras"

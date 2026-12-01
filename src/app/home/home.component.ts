@@ -283,7 +283,7 @@ export class HomeComponent implements AfterViewInit {
     text: 'Atuação no Ensino de Médicos Residentes no Hospital das Clínicas (UFMG) e Hospital Felício Rocho'
   },
   {
-    icon: 'school',
+    icon: 'display_group',
     title: 'Atividade Acadêmica',
     text: 'Professora Assistente do Departamento de Cirurgia da Faculdade de Medicina - UFMG'
   },
@@ -293,19 +293,15 @@ export class HomeComponent implements AfterViewInit {
     text: 'Título de Cirurgiã Cardiovascular certificado pela Sociedade Brasileira de Cirurgia Cardiovascular'
   },
   {
+    icon: 'diversity_1',
+    title: 'Coordenação de Residência e Especialização ',
+    text: 'Organização, gestão e acompanhamento'
+  },
+  {
     icon: 'biotech',
     title: 'Pesquisa Científica',
     text: 'Publicações em Revistas Científicas de impacto, apresentações em Congressos Nacionais e Internacionais'
   },
-  // pode adicionar outros mais
-  /**
-   {
-   icon: '',
-   title: '',
-    text: ''
-  },
-   */
-
   {
     icon: 'volunteer_activism',
     title: 'Trabalho Voluntário',
@@ -316,11 +312,13 @@ export class HomeComponent implements AfterViewInit {
     title: 'ACLS',
     text: 'Instrutora certificada em Suporte Avançado de Vida em Cardiologia pela American Heart Association'
   },
-  {
-    icon: 'diversity_1',
-    title: 'Coordenação de Residência e Especialização ',
-    text: 'Organização, gestão e acompanhamento'
+  // pode adicionar outros mais
+  /**
+   {
+   icon: '',
+   title: '',
+    text: ''
   },
-
+   */
  ];
 }

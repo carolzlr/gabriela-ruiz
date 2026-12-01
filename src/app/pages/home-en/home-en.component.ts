@@ -180,16 +180,18 @@ timeline: any[] = [
       label: 'Postgraduate Studies',
       items: [
         {
-          title: 'Master’s Degree',
-          subtitle: 'Analysis of Mortality According to the Phase of Care in Heart Transplantation',
-          period: 'Completed',
-          desc: "Master's Degree in Surgery and Ophthalmology from the UFMG School of Medicine, obtained in May 2026"
-        },
-        {
           title: 'PhD',
           subtitle: 'Quality of Care in Heart Transplantation',
           period: 'Current',
           desc: 'PhD candidate in the Graduate Program in Surgery and Ophthalmology at the UFMG School of Medicine'
+        },
+        {
+          title: 'Master’s Degree',
+          subtitle: 'Analysis of Mortality According to the Phase of Care in Heart Transplantation',
+          period: 'Completed',
+          desc: "Master's Degree in Surgery and Ophthalmology from the UFMG School of Medicine, obtained in May 2026",
+          linkUrl: 'https://repositorio.ufmg.br/server/api/core/bitstreams/80db7a2a-0f24-49bc-a989-096c4d9d2c1a/content',
+          linkLabel:'Read here'
         }
       ]
     },
@@ -216,14 +218,18 @@ timeline: any[] = [
             }
           ]
         },
-        /**
-         * {
-          title: 'Faculdade de Medicina - UFMG',
-          subtitle: 'Professor Substituto - Departamento de Cirurgia',
-          period: '2024 - Atual',
-          desc: 'Professor substituto das disciplinas XXXX'
+        {
+          title: 'UFMG School of Medicine',
+          subtitle: 'Assistant Professor - Department of Surgery',
+          period: '2024 - Present',
+          desc:'Teaching and contributing to the academic education of medical students, with involvement in theoretical and practical activities in the field of Surgery.'
         },
-         */
+        {
+          title: 'Hospital Felício Rocho',
+          subtitle: 'Coordinator of the Cardiovascular Surgery Residency and Specialization Programs',
+          period: '2026 - Present',
+          desc: 'Responsible for organizing, managing, and overseeing the academic and practical activities of the Cardiovascular Surgery residency and specialization programs.',
+        },
         {
           title: 'Telehealth Center - HC-UFMG',
           subtitle: 'On-call Physician for Acute Myocardial Infarction Care',
@@ -237,21 +243,15 @@ timeline: any[] = [
           desc: 'Educational content platform specializing in Cardiac Intensive Care and Cardiovascular Surgery.'
         },
         {
-          title: 'Instituto Orizonti',
-          subtitle: 'Outpatient Cardiovascular Surgery Consultations',
-          period: '2023 - Presentl',
-          desc: ''
-        },
-        {
-          title: 'Instituto Orizonti',
-          subtitle: 'Coronary Care Unit (CCU) On-call Physician',
-          period: '2023 - Present',
-          desc: ''
-        },
-        {
           title: 'Evangélico Hospital - Specialty Center',
           subtitle: 'Outpatient Cardiovascular Surgery Consultations',
           period: '2024 - Present',
+          desc: ''
+        },
+        {
+          title: 'Instituto Orizonti',
+          subtitle: 'Outpatient Cardiovascular Surgery Consultations',
+          period: '2023 - Presentl',
           desc: ''
         }
       ]
@@ -276,22 +276,24 @@ timeline: any[] = [
     text: 'Clinical teaching for Medical Residents at Hospital das Clínicas (UFMG) and Hospital Felício Rocho.'
   },
   {
-    icon: 'biotech',
-    title: 'Scientific Research',
-    text: 'Publications in high-impact scientific journals and presentations at National and International Congresses.'
+    icon: 'display_group',
+    title: 'Academic Activity',
+    text: 'Assistant Professor in the Department of Surgery at the UFMG School of Medicine.'
   },
-  // pode adicionar outros mais
-  /**
-   {
-   icon: '',
-   title: '',
-    text: ''
-  },
-   */
   {
     icon: 'star_shine',
     title: 'Specialist',
     text: 'Board-certified Cardiovascular Surgeon by the Brazilian Society of Cardiovascular Surgery (SBCCV).'
+  },
+  {
+    icon: 'diversity_1',
+    title: 'Coordinator of the Cardiovascular Surgery Residency and Specialization Programs',
+    text: 'Organizing, managing, and overseeing'
+  },
+  {
+    icon: 'biotech',
+    title: 'Scientific Research',
+    text: 'Publications in high-impact scientific journals and presentations at National and International Congresses.'
   },
   {
     icon: 'volunteer_activism',
@@ -303,10 +305,13 @@ timeline: any[] = [
     title: 'ACLS Instructor',
     text: 'Certified Advanced Cardiovascular Life Support Instructor by the American Heart Association.'
   },
-  {
-    icon: 'school',
-    title: 'Academic Activity',
-    text: 'Substitute Professor in the Department of Surgery at the UFMG School of Medicine.'
+  // pode adicionar outros mais
+  /**
+   {
+   icon: '',
+   title: '',
+    text: ''
   },
+   */
  ];
 }

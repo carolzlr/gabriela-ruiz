@@ -186,7 +186,9 @@ export class HomeEsComponent implements AfterViewInit {
           title: 'Maestría',
           subtitle: 'Análisis de Mortalidad según la Fase de Cuidado en Trasplante Cardíaco',
           period: 'Concluido',
-          desc: 'Título de Magíster en Cirugía y Oftalmología por la Facultad de Medicina de la UFMG, obtenido en mayo de 2026.'
+          desc: 'Título de Magíster en Cirugía y Oftalmología por la Facultad de Medicina de la UFMG, obtenido en mayo de 2026.',
+          linkUrl: 'https://repositorio.ufmg.br/server/api/core/bitstreams/80db7a2a-0f24-49bc-a989-096c4d9d2c1a/content',
+          linkLabel:'Lee aquí'
         }
       ]
     },
@@ -197,7 +199,7 @@ export class HomeEsComponent implements AfterViewInit {
         {
           title: 'EBSERH',
           subtitle: 'Cirujana Cardiovascular en el HC-UFMG',
-          period: '2024 - Actual',
+          period: '2024 - Actualidad',
           desc: 'Miembro del Equipo de Cirugía Cardiovascular desempeñando funciones en trasplantes cardíacos, dispositivos de estimulación cardíaca, trasplante pulmonar, cirugías programadas y de urgencia.',
           extras: [
             {
@@ -212,42 +214,48 @@ export class HomeEsComponent implements AfterViewInit {
             }
           ]
         },
-        /**
-         * {
+        {
           title: 'Facultad de Medicina - UFMG',
-          subtitle: 'Profesor Sustituto - Departamento de Cirugía',
-          period: '2024 - Actual',
-          desc: 'Profesor sustituto de las asignaturas XXXX'
+          subtitle: 'Profesor Adjunto - Departamento de Cirugía',
+          period: '2024 - Actualidad',
+          desc: 'Docencia y contribución a la formación académica de estudiantes de medicina, mediante la participación en actividades teóricas y prácticas en el ámbito de la Cirugía.'
         },
-         */
+        {
+          title: 'Hospital Felício Rocho',
+          subtitle: 'Coordinador de los programas de residencia y especialización en Cirugía Cardiovascular',
+          period: '2026 - Actualidad',
+          desc: 'Responsable de organizar, gestionar y supervisar las actividades académicas y prácticas de los programas de residencia y especialización en Cirugía Cardiovascular.',
+        },
         {
           title: 'Centro de Telemedicina del Hospital das Clínicas - UFMG',
           subtitle: 'Médico de Guardia en la Línea de Cuidado del Infarto Agudo de Miocardio',
-          period: '2024 - Actual',
+          period: '2024 - Actualidad',
           desc: 'Prestación de servicios de teleconsultoría para la Red de Infarto del Ministerio de Salud.'
         },
         {
           title: 'Bedside Medicine',
           subtitle: 'Redactora',
-          period: '2024 - Actual',
+          period: '2024 - Actualidad',
           desc: 'Sitio web de contenidos educativos en las áreas de Cuidados Intensivos Cardiológicos y Cirugía Cardiovascular.'
         },
         {
           title: 'Instituto Orizonti',
           subtitle: 'Consultas Ambulatorias en Cirugía Cardiovascular',
-          period: '2023 - Actual',
+          period: '2023 - Actualidad',
           desc: ''
         },
-        {
+        /**
+         * {
           title: 'Instituto Orizonti',
           subtitle: 'Médico de Guardia en la Unidad Coronaria',
           period: '2023 - Actual',
           desc: ''
         },
+         */
         {
           title: 'Hospital Evangélico - Centro de Especialidades',
           subtitle: 'Consultas Ambulatoria en Cirugía Cardiovascular',
-          period: '2024 - Actual',
+          period: '2024 - Actualidad',
           desc: ''
         }
       ]
@@ -270,22 +278,24 @@ export class HomeEsComponent implements AfterViewInit {
       text: 'Docencia en la formación de Médicos Residentes en el Hospital das Clínicas (UFMG) y Hospital Felício Rocho.'
     },
     {
-      icon: 'biotech',
-      title: 'Investigación Científica',
-      text: 'Publicaciones en revistas científicas de alto impacto, presentaciones en congresos nacionales e internacionales.'
+      icon: 'display_group',
+      title: 'Actividad Académica',
+      text: 'Profesora Adjunto del Departamento de Cirugía de la Facultad de Medicina - UFMG.'
     },
-    // se pueden añadir más elementos
-    /**
-     {
-     icon: '',
-     title: '',
-      text: ''
-    },
-     */
     {
       icon: 'star_shine',
       title: 'Especialista',
       text: 'Título de Especialista en Cirugía Cardiovascular certificado por la Sociedad Brasileña de Cirugía Cardiovascular.'
+    },
+    {
+      icon: 'diversity_1',
+      title: 'Coordinadora de los Programas de Residencia y Especialización en Cirugía Cardiovascular.',
+      text: 'Organizar, gestionar y supervisar'
+    },
+    {
+      icon: 'biotech',
+      title: 'Investigación Científica',
+      text: 'Publicaciones en revistas científicas de alto impacto, presentaciones en congresos nacionales e internacionales.'
     },
     {
       icon: 'volunteer_activism',
@@ -297,10 +307,13 @@ export class HomeEsComponent implements AfterViewInit {
       title: 'ACLS',
       text: 'Instructora certificada en Soporte Vital Cardiovascular Avanzado por la American Heart Association.'
     },
-    {
-      icon: 'school',
-      title: 'Actividad Académica',
-      text: 'Profesora Sustituta del Departamento de Cirugía de la Facultad de Medicina - UFMG.'
+    // se pueden añadir más elementos
+    /**
+     {
+     icon: '',
+     title: '',
+      text: ''
     },
+     */
   ];
 }
